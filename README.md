@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Adhi 👋
 
-<!--
-**adhisetyatuhu/adhisetyatuhu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer with 5+ years of experience building web applications —
+mostly backend work in **JavaScript** and **Python** with **Django**, plus
+1 year of dedicated frontend experience in **React** and **Next.js**.
 
-Here are some ideas to get you started:
+Lately I've been focused on applying AI to solve real problems rather than
+chasing the hype — figuring out where a language model actually earns its
+place in a system. Outside of work I tinker with **AI agents** as a hobby.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Backend: JavaScript, Python, Django, REST APIs
+- 🎨 Frontend: React, Next.js, TypeScript
+- 🤖 Currently exploring: AI agents, applied AI problem-solving
+- 🌐 Portfolio: [adhisetyatuhu.my.id](https://adhisetyatuhu.my.id)
+- ✍️ Blog: [adhisetyatuhu.my.id/blog](https://adhisetyatuhu.my.id/blog)
